@@ -1,0 +1,16 @@
+# Candidate ranges, not a runtime-verified lock. Record pip freeze after setup.
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.12,<2
+scikit-learn>=1.5,<2
+torch>=2.6,<3
+transformers>=4.46,<5
+datasets>=3,<5
+accelerate>=1,<2
+huggingface-hub>=0.34,<1
+safetensors>=0.4,<1
+joblib>=1.4,<2
+matplotlib>=3.9,<4
+psutil>=6,<8
+nbformat>=5.10,<6
+jupyterlab>=4,<5

@@ -1,0 +1,6 @@
+{
+  "source_cell": 33,
+  "actual_two_small_head_forward_calls_seconds": 0.001927,
+  "demo_cell_total_seconds": 16.272,
+  "interpretation": "Historical measured timing including separate I/O context; not a guarantee for the revised code or another device."
+}

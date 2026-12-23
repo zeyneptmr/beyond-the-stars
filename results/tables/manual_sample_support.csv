@@ -1,0 +1,5 @@
+partition,stratum,n
+calibration,enriched,32
+calibration,random,48
+final,enriched,48
+final,random,72

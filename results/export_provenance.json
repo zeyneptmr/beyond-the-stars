@@ -1,0 +1,531 @@
+{
+  "source_notebook_sha256": "a1ea97573a4a921510bb59cd8bdbc97f76d137f02d488fb9a1541374b8390309",
+  "method": "JSON-only extraction; no training, inference, cell execution or statistical recomputation.",
+  "supplementary_outputs_available": true,
+  "tables_use_displayed_precision": true,
+  "product_aliases_consistent_across_tables": true,
+  "public_time_plot_uses_anonymous_product_labels": true,
+  "plot_edits": "18 figures preserve all original pixels; HDI time figure changes six legend text rectangles only, verified unchanged outside them.",
+  "excluded": [
+    "raw review tables",
+    "private annotation rows",
+    "Drive listing and paths",
+    "error tracebacks",
+    "Colab UI scripts and metadata",
+    "private human-review queues"
+  ],
+  "exports": [
+    {
+      "name": "category_summary",
+      "kind": "displayed_table",
+      "source_cell": 9,
+      "source_output": 1,
+      "display_precision_only": true,
+      "source_rows": 7,
+      "csv_included": true,
+      "index_labels_restored_in_csv": true
+    },
+    {
+      "name": "eda_distributions",
+      "kind": "original_plot_pixels",
+      "source_cell": 9,
+      "source_output": 2,
+      "metadata_removed": true,
+      "original_pixel_sha256": "ff15bcdacc878a2bef82b5daede978959fa72a3228670f149aefb8aa4b47504a",
+      "public_pixel_sha256": "ff15bcdacc878a2bef82b5daede978959fa72a3228670f149aefb8aa4b47504a",
+      "public_png_sha256": "b37fcfcacab30294e50726830b3c1c4c78dc51de7b807d2691ea0b98d30714f6",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "product_review_volume",
+      "kind": "original_plot_pixels",
+      "source_cell": 9,
+      "source_output": 3,
+      "metadata_removed": true,
+      "original_pixel_sha256": "90a2302c482058944ca983958bcb29fe8544e8977c6547b40ab61789dc16ba4b",
+      "public_pixel_sha256": "90a2302c482058944ca983958bcb29fe8544e8977c6547b40ab61789dc16ba4b",
+      "public_png_sha256": "a9e9f32df93ea177542220c188b5a7f9f156766f520b7fb1d4ddaa04a4881421",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "window_support",
+      "kind": "displayed_table",
+      "source_cell": 9,
+      "source_output": 5,
+      "display_precision_only": true,
+      "source_rows": 4,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "auxiliary_label_support",
+      "kind": "displayed_table",
+      "source_cell": 11,
+      "source_output": 1,
+      "display_precision_only": true,
+      "source_rows": 6,
+      "csv_included": true,
+      "index_labels_restored_in_csv": true
+    },
+    {
+      "name": "smoke_metrics",
+      "kind": "displayed_table",
+      "source_cell": 14,
+      "source_output": 2,
+      "display_precision_only": true,
+      "source_rows": 16,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "manual_sample_support",
+      "kind": "displayed_table",
+      "source_cell": 17,
+      "source_output": 0,
+      "display_precision_only": true,
+      "source_rows": 6,
+      "csv_included": true,
+      "index_labels_restored_in_csv": true
+    },
+    {
+      "name": "sentiment_final_metrics",
+      "kind": "displayed_table",
+      "source_cell": 21,
+      "source_output": 0,
+      "display_precision_only": true,
+      "source_rows": 29,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "hdi_window_preview",
+      "kind": "displayed_table",
+      "source_cell": 26,
+      "source_output": 0,
+      "display_precision_only": true,
+      "source_rows": 13,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "hdi_suspicion_distributions",
+      "kind": "original_plot_pixels",
+      "source_cell": 26,
+      "source_output": 1,
+      "metadata_removed": true,
+      "original_pixel_sha256": "523265c3c173fa408a5294fb65982975cbcf9b1077915f465e658d5def125939",
+      "public_pixel_sha256": "523265c3c173fa408a5294fb65982975cbcf9b1077915f465e658d5def125939",
+      "public_png_sha256": "81cb6f714242dcac87def9c44b3b3ca155270d9e3651cdedabebef1f2ad34995",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "complaint_topic_trends",
+      "kind": "original_plot_pixels",
+      "source_cell": 26,
+      "source_output": 2,
+      "metadata_removed": true,
+      "original_pixel_sha256": "ffc721b359c6314abe0a8a0f1db60f08915f16fdba73c1d6be57b7e947585197",
+      "public_pixel_sha256": "ffc721b359c6314abe0a8a0f1db60f08915f16fdba73c1d6be57b7e947585197",
+      "public_png_sha256": "faac3982c3b87950c8629f8de340fc04fb234e3bb7ececd6abf0ef33d933d9b7",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "directional_discrepancy",
+      "kind": "original_plot_pixels",
+      "source_cell": 26,
+      "source_output": 3,
+      "metadata_removed": true,
+      "original_pixel_sha256": "5a3bb1db55f269ea2e629c9fba7078ae92ca3c82547c5909a7af7b324b29cd8e",
+      "public_pixel_sha256": "5a3bb1db55f269ea2e629c9fba7078ae92ca3c82547c5909a7af7b324b29cd8e",
+      "public_png_sha256": "b026cc5bfdf81ce4a109ac61d7574dbf9d702618efad8ffdfafb6a2d45ed0313",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "forecast_summary",
+      "kind": "displayed_table",
+      "source_cell": 29,
+      "source_output": 1,
+      "display_precision_only": true,
+      "source_rows": 45,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "resource_log_preview",
+      "kind": "displayed_table",
+      "source_cell": 31,
+      "source_output": 0,
+      "display_precision_only": true,
+      "source_rows": 12,
+      "csv_included": false,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "forecast_failure_examples",
+      "kind": "displayed_table",
+      "source_cell": 31,
+      "source_output": 2,
+      "display_precision_only": true,
+      "source_rows": 26,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "clean_forecast",
+      "kind": "original_plot_pixels",
+      "source_cell": 31,
+      "source_output": 3,
+      "metadata_removed": true,
+      "original_pixel_sha256": "3a1fdda07eeed55acf7faf6f6b43452b3345567be9bf661623f5cffc73dd2bcc",
+      "public_pixel_sha256": "3a1fdda07eeed55acf7faf6f6b43452b3345567be9bf661623f5cffc73dd2bcc",
+      "public_png_sha256": "d3aecefd64c419f2cb5a1485c63cf009d81ad7d0f694fc62c38c63f6ebdb966a",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "hdi_distribution",
+      "kind": "original_plot_pixels",
+      "source_cell": 31,
+      "source_output": 4,
+      "metadata_removed": true,
+      "original_pixel_sha256": "84ca8d7eae09b9439967a5b7a5aad8b744ea8f1805263b5e4de294adcae69a23",
+      "public_pixel_sha256": "84ca8d7eae09b9439967a5b7a5aad8b744ea8f1805263b5e4de294adcae69a23",
+      "public_png_sha256": "c2c127bb3aa8c565c33f66e78eb278084ab7d11ed7b119e200959d8b6eee42bf",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "suspicion_distribution",
+      "kind": "original_plot_pixels",
+      "source_cell": 31,
+      "source_output": 5,
+      "metadata_removed": true,
+      "original_pixel_sha256": "6462d096e4044e4135dfde8fb670a25ddf5536fb3756567addf33626d57201c8",
+      "public_pixel_sha256": "6462d096e4044e4135dfde8fb670a25ddf5536fb3756567addf33626d57201c8",
+      "public_png_sha256": "82a5a20e4a75e5472348128ef639f36c991188f7186e0c116da5f8a564f92709",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "rating_text_time_trends",
+      "kind": "original_plot_pixels",
+      "source_cell": 31,
+      "source_output": 6,
+      "metadata_removed": true,
+      "original_pixel_sha256": "b732e7869903e9647d76fc49a753a896c41121386793a062dfdb98be30aeed59",
+      "public_pixel_sha256": "b732e7869903e9647d76fc49a753a896c41121386793a062dfdb98be30aeed59",
+      "public_png_sha256": "0045e3d893447c9a44844f61d0075ccb50245cb5ed487507353d89d529b2d2b7",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "missing_numeric_forecast",
+      "kind": "original_plot_pixels",
+      "source_cell": 31,
+      "source_output": 7,
+      "metadata_removed": true,
+      "original_pixel_sha256": "9452f1076042efda92ea34614cd1d3fe6cdb1f9fbd06a62efb6f1a8bc1ea1bec",
+      "public_pixel_sha256": "9452f1076042efda92ea34614cd1d3fe6cdb1f9fbd06a62efb6f1a8bc1ea1bec",
+      "public_png_sha256": "324a4dfae8fdc42480fc5b195e01b467fb69d78354f37e01f004694fd3750c3f",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "stars_bert_comparison",
+      "kind": "displayed_table",
+      "source_cell": 32,
+      "source_output": 0,
+      "display_precision_only": true,
+      "source_rows": 9,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "stars_bert_counts",
+      "kind": "displayed_table",
+      "source_cell": 32,
+      "source_output": 1,
+      "display_precision_only": true,
+      "source_rows": 5,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "stars_bert_metrics",
+      "kind": "original_plot_pixels",
+      "source_cell": 32,
+      "source_output": 3,
+      "metadata_removed": true,
+      "original_pixel_sha256": "8611f587d87a99c9c257beb7a84146446b498e440c77872f0aa4864ca8bcbaec",
+      "public_pixel_sha256": "8611f587d87a99c9c257beb7a84146446b498e440c77872f0aa4864ca8bcbaec",
+      "public_png_sha256": "15b357cb2692a1a2cd099280b706bf5fa4e7b8f996ba946e74692f9523914bae",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "stars_bert_confusion_matrices",
+      "kind": "original_plot_pixels",
+      "source_cell": 32,
+      "source_output": 4,
+      "metadata_removed": true,
+      "original_pixel_sha256": "c6df18f6840e3e8113331439c5bbf6f5bdc4274542fdf44a7c00a467955a2c60",
+      "public_pixel_sha256": "c6df18f6840e3e8113331439c5bbf6f5bdc4274542fdf44a7c00a467955a2c60",
+      "public_png_sha256": "f74560869eae29e3402e521bd180f4fe83013dc285b3c971b3f70224b2d66d22",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "demo_saved_replay",
+      "kind": "displayed_table",
+      "source_cell": 33,
+      "source_output": 1,
+      "display_precision_only": true,
+      "source_rows": 3,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "demo_actual_head_forward",
+      "kind": "displayed_table",
+      "source_cell": 33,
+      "source_output": 3,
+      "display_precision_only": true,
+      "source_rows": 3,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "paired_product_bootstrap",
+      "kind": "original_plot_pixels",
+      "source_cell": 35,
+      "source_output": 0,
+      "metadata_removed": true,
+      "original_pixel_sha256": "a058c2b6d2e10ec4aa918e7529110e3249edfb6cf1ca6329577e83fc9c5d8669",
+      "public_pixel_sha256": "a058c2b6d2e10ec4aa918e7529110e3249edfb6cf1ca6329577e83fc9c5d8669",
+      "public_png_sha256": "da6cd5d9f93b077d3b9335fd95b46add9bd1a9821351eb6c78ec4fcfa8f18741",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "risk_detection",
+      "kind": "original_plot_pixels",
+      "source_cell": 35,
+      "source_output": 1,
+      "metadata_removed": true,
+      "original_pixel_sha256": "50479fd2cc7f147688380642d238f396de5ac55d2f3c00a8e49739862112a6bc",
+      "public_pixel_sha256": "50479fd2cc7f147688380642d238f396de5ac55d2f3c00a8e49739862112a6bc",
+      "public_png_sha256": "bc3f16e6b3e7a184eb9b9fd89d6827561915359db0999f613a709b4c356d5d0a",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "zero_target_and_same_seed_robustness",
+      "kind": "original_plot_pixels",
+      "source_cell": 35,
+      "source_output": 2,
+      "metadata_removed": true,
+      "original_pixel_sha256": "44c27174dddd8c0e5fedf6a85f2e2cdd60fb759bffca90ab4dd3e48858295b90",
+      "public_pixel_sha256": "44c27174dddd8c0e5fedf6a85f2e2cdd60fb759bffca90ab4dd3e48858295b90",
+      "public_png_sha256": "f431b1b14e27e0ec92b1bc89b35b45549b67a54d26556f57306bee61658362f2",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "stars_or_bert",
+      "kind": "original_plot_pixels",
+      "source_cell": 35,
+      "source_output": 3,
+      "metadata_removed": true,
+      "original_pixel_sha256": "a13dff7b15f4b9bb52a558f4ffc76185052b4e9cb4654fabddbeb7aa421c4a5d",
+      "public_pixel_sha256": "a13dff7b15f4b9bb52a558f4ffc76185052b4e9cb4654fabddbeb7aa421c4a5d",
+      "public_png_sha256": "6aff5a85dc03b9fafcbf7a683d6d67d0f6484e7fc7e68dc4d0f8c440dea4f02e",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "hdi_snapshot",
+      "kind": "original_plot_pixels",
+      "source_cell": 35,
+      "source_output": 4,
+      "metadata_removed": true,
+      "original_pixel_sha256": "30504e96fbf30c5c5378f90ce8082db6adf756418611297209ea8df5ff62c475",
+      "public_pixel_sha256": "30504e96fbf30c5c5378f90ce8082db6adf756418611297209ea8df5ff62c475",
+      "public_png_sha256": "3ce9a32c09c51d1cca141312032dcd6de3ecfe651accbd717471045d9140fdf5",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "hdi_matched_products",
+      "kind": "original_plot_pixels",
+      "source_cell": 35,
+      "source_output": 5,
+      "metadata_removed": true,
+      "original_pixel_sha256": "3be0b3afc32ceec81cd5f82600b10ccf771ecbdf134d6843d242c2256c24c581",
+      "public_pixel_sha256": "3be0b3afc32ceec81cd5f82600b10ccf771ecbdf134d6843d242c2256c24c581",
+      "public_png_sha256": "10185cbf6a458449f37f27f44373da04082c8f2006217a98d659a6693aa5d5ae",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [],
+      "edit_description": null
+    },
+    {
+      "name": "hdi_time_support",
+      "kind": "legend_label_edit",
+      "source_cell": 35,
+      "source_output": 6,
+      "metadata_removed": true,
+      "original_pixel_sha256": "2e70599580f6f1fa29259a446fc400e741304ed9fb3665d3c43e87143d6b33c4",
+      "public_pixel_sha256": "cf798ffcab8491a068f0c2fb0e4d8275970f587178c659f6faf52f841ed08d15",
+      "public_png_sha256": "2d826759fc1d2437fd86551382450f7972347a828c0948f1c58f6d28fc0bb3a0",
+      "pixels_outside_edit_regions_unchanged": true,
+      "edit_regions": [
+        {
+          "box_xyxy_exclusive": [
+            102,
+            40,
+            162,
+            51
+          ],
+          "public_label": "Product 001"
+        },
+        {
+          "box_xyxy_exclusive": [
+            102,
+            55,
+            162,
+            66
+          ],
+          "public_label": "Product 002"
+        },
+        {
+          "box_xyxy_exclusive": [
+            210,
+            40,
+            270,
+            51
+          ],
+          "public_label": "Product 003"
+        },
+        {
+          "box_xyxy_exclusive": [
+            210,
+            55,
+            270,
+            66
+          ],
+          "public_label": "Product 005"
+        },
+        {
+          "box_xyxy_exclusive": [
+            317,
+            40,
+            377,
+            51
+          ],
+          "public_label": "Product 007"
+        },
+        {
+          "box_xyxy_exclusive": [
+            317,
+            55,
+            377,
+            66
+          ],
+          "public_label": "Product 010"
+        }
+      ],
+      "edit_description": "Only legend hash text replaced by consistent public product aliases; no numerical data, markers, axes or curves changed."
+    },
+    {
+      "name": "event_support",
+      "kind": "displayed_table",
+      "source_cell": 35,
+      "source_output": 8,
+      "display_precision_only": true,
+      "source_rows": 2,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "clean_risk_summary",
+      "kind": "displayed_table",
+      "source_cell": 35,
+      "source_output": 10,
+      "display_precision_only": true,
+      "source_rows": 13,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "paired_product_bootstrap",
+      "kind": "displayed_table",
+      "source_cell": 35,
+      "source_output": 12,
+      "display_precision_only": true,
+      "source_rows": 10,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "same_seed_robustness",
+      "kind": "displayed_table",
+      "source_cell": 35,
+      "source_output": 14,
+      "display_precision_only": true,
+      "source_rows": 31,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "stars_or_bert",
+      "kind": "displayed_table",
+      "source_cell": 35,
+      "source_output": 16,
+      "display_precision_only": true,
+      "source_rows": 13,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "hdi_matched_products",
+      "kind": "displayed_table",
+      "source_cell": 35,
+      "source_output": 18,
+      "display_precision_only": true,
+      "source_rows": 4,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    },
+    {
+      "name": "human_review_queue_support",
+      "kind": "displayed_table",
+      "source_cell": 35,
+      "source_output": 20,
+      "display_precision_only": true,
+      "source_rows": 6,
+      "csv_included": true,
+      "index_labels_restored_in_csv": false
+    }
+  ]
+}

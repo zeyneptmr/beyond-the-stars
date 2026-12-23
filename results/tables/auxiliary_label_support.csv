@@ -1,0 +1,4 @@
+split,negative_count,negative_present_n,negative_fraction,positive_count,positive_present_n,positive_fraction
+test,834,540,0.647482,834,439,0.526379
+train,2018,1274,0.631318,2018,1154,0.571853
+validation,166,109,0.656627,166,86,0.518072

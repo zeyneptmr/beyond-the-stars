@@ -1,0 +1,86 @@
+{
+  "private_dir": "../beyond-the-stars-private",
+  "main_csv": "main.csv",
+  "main_separator": ",",
+  "coverage_mode": "retrospective_observed",
+  "coverage_csv": null,
+  "absa_dir": "absa-tr",
+  "model_name": "dbmdz/bert-base-turkish-uncased",
+  "model_revision": "6cb8cd880acc6f7d9723161b573fce0dfd23b39b",
+  "absa_revision": "530528cc10b8c73161516254aa1ccf44f8981691",
+  "main_revision": "3b390598dac913449a75b624a06e985a1c5d726c",
+  "reviews": {
+    "absa_content_reviewed": false,
+    "ai_annotation_and_unknown_star_exposure_accepted": false,
+    "licenses_reviewed": false,
+    "overlap_candidates_reviewed": false,
+    "retrospective_availability_limit_accepted": false
+  },
+  "history_days": 90,
+  "horizon_days": 30,
+  "stride_days": 30,
+  "min_history": 20,
+  "min_future": 5,
+  "anchor_start": "2023-03-12",
+  "split_periods": {
+    "train": [
+      "2022-12-12",
+      "2024-09-30"
+    ],
+    "validation": [
+      "2024-09-30",
+      "2025-05-07"
+    ],
+    "test": [
+      "2025-05-07",
+      "2025-12-13"
+    ]
+  },
+  "min_windows_per_split": 30,
+  "min_products_per_split": 5,
+  "seeds": [
+    13,
+    42,
+    2026
+  ],
+  "text_features": 20000,
+  "svd_dim": 32,
+  "branch_dim": 16,
+  "epochs": 150,
+  "patience": 12,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "modality_dropout": 0.1,
+  "sentiment": {
+    "epochs": 3,
+    "batch_size": 8,
+    "gradient_accumulation": 2,
+    "max_length": 192,
+    "learning_rate": 2e-05,
+    "train_last_layers": 2,
+    "patience": 1,
+    "inference_batch_size": 32,
+    "seed": 42
+  },
+  "overlap": {
+    "similarity": 0.9,
+    "max_candidates": 1000,
+    "min_tokens": 4
+  },
+  "manual": {
+    "total": 200,
+    "random": 120,
+    "calibration_fraction": 0.4
+  },
+  "optional_min_windows": 20,
+  "optional_min_products": 5,
+  "risk_threshold": 0.2,
+  "bootstrap_repetitions": 500,
+  "smoke": {
+    "windows_per_split": 6,
+    "max_unique_texts": 2000,
+    "max_reviews_per_window": 500,
+    "min_windows_per_split": 2
+  },
+  "expected_main_sha256": "d5b6a962237e5353a69a18347894bd51827adfcfa233d0ff795f7d96408d73d7"
+}

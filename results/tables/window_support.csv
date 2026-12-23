@@ -1,0 +1,4 @@
+split,windows,primary,products,no_future_reviews,sparse_observed_future
+test,832,813,299,1,18
+train,4168,4050,318,6,112
+validation,1246,1198,327,3,45

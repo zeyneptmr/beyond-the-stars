@@ -1,0 +1,16 @@
+{
+  "purpose": "Explicit compatibility, not replacement of historical provenance.",
+  "original_notebook_sha256": "be69a1ce00088c2b4f1ecef4007dcabecdafc147fea87430ddeb6b731523ed50",
+  "modules": {
+    "sentiment": {
+      "historical_sha256": "3fce9dfed4a6adf48ccd3c34670a8b5e21a3eaad26512d44dc3530a9ec436673",
+      "delivery_sha256": "e0a6272958f3ed740e91e5877a7776def0d7bc6cc07930f2081d135fcadde748",
+      "scope": "SQL write repair and historical-spec reuse only; model and cache identities unchanged"
+    },
+    "evaluate": {
+      "historical_sha256": "2e1b53f9b119d84eae46399b37bfae2b67a9c49962b0fad6f114a89ba784b971",
+      "delivery_sha256": "3a2884d02ac66e338368e550642906786fda9c83725dcfd6b990eea45eee5dfc",
+      "scope": "Adds an explicit new-run reduced robustness option; archive access is read-only; historical protocol remains unchanged"
+    }
+  }
+}

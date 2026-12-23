@@ -1,0 +1,5 @@
+stratum,subset,n_evaluated,uncertain_excluded,true_complaints,star_missed_complaints,star_missed_BERT_recovered,high_4_5_BERT_true_complaints_detected
+random,all,69,3,7,4,4,4
+random,high_4_5,62,2,4,4,4,4
+enriched,all,42,6,9,9,6,6
+enriched,high_4_5,42,5,9,9,6,6

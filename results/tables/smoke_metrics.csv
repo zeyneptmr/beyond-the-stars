@@ -1,0 +1,16 @@
+model,seed,scenario,diagnostic_only,observation_protocol,mae,rmse,n,risk_positive_n,pr_auc_average_precision,risk_f1,weighted_mae,product_macro_mae
+B0,0,clean,True,retrospective_observed,0.034362,0.037673,6,0,NaN,NaN,0.035685,0.032657
+B0,13,missing_numeric_1.0,True,retrospective_observed,0.034362,0.037673,6,0,NaN,NaN,0.035685,0.032657
+B1,0,clean,True,retrospective_observed,0.016231,0.030369,6,0,NaN,NaN,0.015452,0.019477
+C,13,clean,True,retrospective_observed,0.537237,0.542938,6,0,NaN,NaN,0.531503,0.529420
+C,13,missing_numeric_1.0,True,retrospective_observed,0.487495,0.488147,6,0,NaN,NaN,0.487725,0.483808
+F,13,clean,True,retrospective_observed,0.390080,0.390902,6,0,NaN,NaN,0.388303,0.385663
+F,13,missing_numeric_1.0,True,retrospective_observed,0.432528,0.433311,6,0,NaN,NaN,0.432814,0.428913
+G,13,clean,True,retrospective_observed,0.469388,0.475741,6,0,NaN,NaN,0.450727,0.460535
+G,13,missing_numeric_1.0,True,retrospective_observed,0.487681,0.492248,6,0,NaN,NaN,0.457554,0.486599
+G_no_conflict,13,clean,True,retrospective_observed,0.462387,0.465096,6,0,NaN,NaN,0.468837,0.453825
+G_no_conflict,13,missing_numeric_1.0,True,retrospective_observed,0.489630,0.494073,6,0,NaN,NaN,0.505278,0.479214
+Hybrid_fixed,0,clean,True,retrospective_observed,0.088250,0.093864,6,0,NaN,NaN,0.085973,0.089037
+N,13,clean,True,retrospective_observed,0.487380,0.491867,6,0,NaN,NaN,0.475160,0.478642
+T,13,clean,True,retrospective_observed,0.458554,0.459643,6,0,NaN,NaN,0.461707,0.455091
+T,13,missing_numeric_1.0,True,retrospective_observed,0.458554,0.459643,6,0,NaN,NaN,0.461707,0.455091

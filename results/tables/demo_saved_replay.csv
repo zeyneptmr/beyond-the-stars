@@ -1,0 +1,3 @@
+example,window_id,observed_target,saved_normal_prediction,saved_missing_numeric_prediction,absolute_error
+typical,2198,0.000,0.001997,0.003059,0.001997
+false_or_missed_warning,2655,0.375,0.029908,0.019189,0.345092

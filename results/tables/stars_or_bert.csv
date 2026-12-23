@@ -1,0 +1,13 @@
+stratum,subset,method,n,uncertain_excluded,positive_support,added_TP_vs_stars,added_FP_vs_stars,added_TP_vs_BERT,added_FP_vs_BERT,TN,FP,FN,TP,precision,recall,f1
+random,all,Stars,69,3,7,0,0,0,0,62,0,4,3,1.00000,0.42857,0.60000
+random,all,BERT,69,3,7,4,5,0,0,57,5,0,7,0.58333,1.00000,0.73684
+random,all,Stars_OR_BERT,69,3,7,4,5,0,0,57,5,0,7,0.58333,1.00000,0.73684
+random,high_4_5,Stars,62,2,4,0,0,0,0,58,0,4,0,NaN,0.00000,0.00000
+random,high_4_5,BERT,62,2,4,4,4,0,0,54,4,0,4,0.50000,1.00000,0.66667
+random,high_4_5,Stars_OR_BERT,62,2,4,4,4,0,0,54,4,0,4,0.50000,1.00000,0.66667
+enriched,all,Stars,42,6,9,0,0,0,0,33,0,9,0,NaN,0.00000,0.00000
+enriched,all,BERT,42,6,9,6,5,0,0,28,5,3,6,0.54545,0.66667,0.60000
+enriched,all,Stars_OR_BERT,42,6,9,6,5,0,0,28,5,3,6,0.54545,0.66667,0.60000
+enriched,high_4_5,Stars,42,5,9,0,0,0,0,33,0,9,0,NaN,0.00000,0.00000
+enriched,high_4_5,BERT,42,5,9,6,5,0,0,28,5,3,6,0.54545,0.66667,0.60000
+enriched,high_4_5,Stars_OR_BERT,42,5,9,6,5,0,0,28,5,3,6,0.54545,0.66667,0.60000

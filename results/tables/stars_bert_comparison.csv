@@ -1,0 +1,9 @@
+stratum,subset,method,n_evaluated,uncertain_excluded,positive_support,negative_support,precision,recall,f1,TN,FP,FN,TP,undefined_reason
+random,all,Stars_1_2,69,3,7,62,1.0000,0.4286,0.6000,62,0,4,3,
+random,all,BERT_frozen_threshold,69,3,7,62,0.5833,1.0000,0.7368,57,5,0,7,
+random,high_4_5,Stars_1_2,62,2,4,58,NaN,0.0000,0.0000,58,0,4,0,precision undefined: no predicted complaints
+random,high_4_5,BERT_frozen_threshold,62,2,4,58,0.5000,1.0000,0.6667,54,4,0,4,
+enriched,all,Stars_1_2,42,6,9,33,NaN,0.0000,0.0000,33,0,9,0,precision undefined: no predicted complaints
+enriched,all,BERT_frozen_threshold,42,6,9,33,0.5455,0.6667,0.6000,28,5,3,6,
+enriched,high_4_5,Stars_1_2,42,5,9,33,NaN,0.0000,0.0000,33,0,9,0,precision undefined: no predicted complaints
+enriched,high_4_5,BERT_frozen_threshold,42,5,9,33,0.5455,0.6667,0.6000,28,5,3,6,

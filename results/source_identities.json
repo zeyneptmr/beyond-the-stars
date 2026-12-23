@@ -1,0 +1,10 @@
+{
+  "status": "source identities checked",
+  "revisions": {
+    "main_revision": "3b390598dac913449a75b624a06e985a1c5d726c",
+    "absa_revision": "530528cc10b8c73161516254aa1ccf44f8981691",
+    "model_revision": "6cb8cd880acc6f7d9723161b573fce0dfd23b39b"
+  },
+  "local_main_sha256": "d5b6a962237e5353a69a18347894bd51827adfcfa233d0ff795f7d96408d73d7",
+  "remote_main_equivalence": "download receipt available"
+}

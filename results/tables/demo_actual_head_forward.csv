@@ -1,0 +1,3 @@
+window_id,history_reviews,prediction_date,observed_target_for_evaluation_only,LIVE_small_head_normal,LIVE_small_head_missing_numeric
+2198,31,2025-08-28 00:00:00,0.000,0.001997,0.003059
+2655,39,2025-08-28 00:00:00,0.375,0.029908,0.019189
